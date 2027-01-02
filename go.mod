@@ -1,8 +1,6 @@
 module github.com/verily-src/fsh-lint
 
-go 1.23.0
-
-toolchain go1.23.4
+go 1.25.0
 
 require (
 	github.com/antlr4-go/antlr/v4 v4.13.1
@@ -10,7 +8,7 @@ require (
 	github.com/iancoleman/strcase v0.3.0
 	github.com/spf13/pflag v1.0.6
 	golang.org/x/term v0.32.0
-	golang.org/x/text v0.25.0
+	golang.org/x/text v0.39.0
 )
 
 require (
